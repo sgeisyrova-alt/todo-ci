@@ -1,0 +1,10 @@
+PRIORITY_MARKS = {
+    1: " (!!!)",
+    2: " (!!)",
+    3: " (!)"
+}
+
+
+def add_priority(task, priority):
+    mark = PRIORITY_MARKS.get(priority, "")
+    return task + mark
