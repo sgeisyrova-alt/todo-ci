@@ -6,7 +6,13 @@ PRIORITY_MARKS = {
 
 
 def add_priority(task, priority):
-    if priority not in PRIORITY_MARKS:
-        return task
+    mark = PRIORITY_MARKS.get(priority, "")
+    return task + mark
 
-    return task + PRIORITY_MARKS[priority]
+
+def create_task(name, priority):
+    return {
+        "name": name,
+        "priority": priority,
+        "title": add_priority(name, priority)
+    }
