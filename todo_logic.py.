@@ -5,11 +5,9 @@ PRIORITY_MARKS = {
     3: " (!)"
 }
 
-
 def add_priority(task, priority):
     mark = PRIORITY_MARKS.get(priority, "")
     return task + mark
-
 
 def create_task(name, priority):
     return {
