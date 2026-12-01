@@ -1,10 +1,15 @@
-from todo_logic import add_priority
+from todo_api import add_task, get_tasks
 
 
 def main():
-    task = input("Введите задачу: ")
+    name = input("Введите задачу: ")
     priority = int(input("Введите приоритет (1-3): "))
-    print(add_priority(task, priority))
+
+    add_task(name, priority)
+
+    print("Список задач:")
+    for task in get_tasks():
+        print(task["title"])
 
 
 if __name__ == "__main__":
